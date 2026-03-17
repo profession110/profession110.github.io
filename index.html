@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>节水知识答题</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "微软雅黑", sans-serif;
+        }
+        body {
+            background-color: #f0f8ff;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .title {
+            text-align: center;
+            color: #0066cc;
+            margin-bottom: 20px;
+        }
+        .question {
+            margin-bottom: 20px;
+            font-size: 18px;
+            color: #333;
+        }
+        .options {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        .option {
+            margin-bottom: 10px;
+            cursor: pointer;
+            padding: 8px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .option:hover {
+            background: #e6f7ff;
+        }
+        .option.selected {
+            background: #99ccff;
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background: #0066cc;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        .btn:hover {
+            background: #0052a3;
+        }
+        .result {
+            display: none;
+            margin-top: 30px;
+            text-align: center;
+        }
+        .score {
+            font-size: 24px;
+            color: #e64340;
+            margin-bottom: 20px;
+        }
+        .analysis {
+            text-align: left;
+            margin-top: 20px;
+            color: #666;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">节水知识小测试</h1>
+        <div id="quiz-container"></div>
+        <button class="btn" id="submit-btn">提交答案</button>
+        <div class="result" id="result-container">
+            <h2 class="score">你的得分：<span id="score">0</span>分</h2>
+            <div class="analysis" id="analysis"></div>
+        </div>
+    </div>
+
+    <script>
+        // 👇 在这里替换成你的节水题库
+        const quizData = [
+            {
+                question: "1. 我国人均水资源量约为世界平均水平的多少？",
+                options: ["A. 1/2", "B. 1/4", "C. 1/3"],
